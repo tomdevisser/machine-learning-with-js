@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TensorFlow.js</title>
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <script type="module" src="./src/script.js" defer></script>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <h1>TensorFlow.js: Using a pre-trained model</h1>
+
+    <main>
+      <!-- Detections based on images -->
+      <section id="image">
+        <h2>Detections based on an uploaded image</h2>
+        <input type="file" id="image-upload" name="image" accept="image/*" />
+        <div id="image-preview"></div>
+
+        <div id="predictions" style="display: none">
+          <p><strong>Class:</strong> <span class="class"></span></p>
+          <p><strong>Confidence:</strong> <span class="score"></span></p>
+        </div>
+      </section>
+
+      <!-- Detections based on webcam feed -->
+      <section id="webcam">
+        <h2>Detections based on a webcam feed</h2>
+
+        <div class="button-group">
+          <button id="start-webcam">Webcam</button>
+          <button id="capture-image" disabled>Capture</button>
+          <button id="predict-image" disabled>Predict</button>
+          <button id="detect-face" disabled>Detect face</button>
+        </div>
+
+        <video id="webcam-feed"></video>
+        <canvas id="webcam-image"></canvas>
+
+        <div id="predictions" style="display: none">
+          <p><strong>Class:</strong> <span class="class"></span></p>
+          <p><strong>Confidence:</strong> <span class="score"></span></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

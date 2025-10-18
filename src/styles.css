@@ -1,0 +1,32 @@
+body {
+  background-color: rgb(47, 47, 63);
+  color: #fff;
+  font-family: 'MonoLisa Variable', monospace;
+  padding: 4rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+img {
+  border-radius: 4px;
+  margin-block: 2rem;
+}
+
+section {
+  border: 1px solid #eee;
+  padding: 2rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
